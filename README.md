@@ -133,7 +133,7 @@ The array type stays Person - there is no subclass-specific typing in the collec
 ---
 ### Sample Output
 
-[View Output](OuputTerminal-Unit9.txt)
+[View Output](OutputTerminal-Unit9.txt)
 
 ---
 ## Acknowledgments
