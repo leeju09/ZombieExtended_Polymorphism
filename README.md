@@ -117,23 +117,23 @@ Zombies start with 4 HP, so two non-critical pistol hits or one crit kills them.
 
 1. Polymorphic collection
   Main Builds a Person[] that holds a mix of base Person and all three subclasses:
-<img src="Screenshot 2026-11-04 181849.png" alt="Terminal Output" width="400"/>
+<img src="Screenshot 2026-12-15 142940.png" alt="Terminal Output" width="400"/>
 The array type stays Person - there is no subclass-specific typing in the collection itself.
 
 2. Runtime type checking with instanceof
   Subclass-specific state is surfaced in the reporting methods:
-<img src="Screenshot 2026-11-04 181849.png" alt="Terminal Output" width="400"/>
+<img src="Screenshot 2026-12-15 143059.png" alt="Terminal Output" width="400"/>
   and in Battle.canAttack:
-<img src="Screenshot 2026-11-04 181849.png" alt="Terminal Output" width="400"/>
+<img src="Screenshot 2026-12-15 143130.png" alt="Terminal Output" width="400"/>
 
 3. Polymorphic behavior dispatch
    The coordinator (Main) avoids instanceof entirely by calling a polymorphic hook:
-<img src="Screenshot 2026-11-04 181849.png" alt="Terminal Output" width="400"/>
+<img src="Screenshot 2026-12-15 143225.png" alt="Terminal Output" width="400"/>
 
 ---
 ### Sample Output
 
-[View Output](ZombieSim_text.txt)
+[View Output](Ouput Terminal - Unit 9.txt)
 
 ---
 ## Acknowledgments
