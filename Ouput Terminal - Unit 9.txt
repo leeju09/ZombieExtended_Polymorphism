@@ -1,0 +1,298 @@
+=====================
+ Zombie Apocalypse - Simulation
+=====================
+
+Survivors: 10
+Zombies: 18
+
+--- Battle Begins ---
+
+>>> DAY 1 <<<
+ [ShieldBearer] Julia raised shield! (3 rounds / 5 dmg cap)
+ [Sniper] Diamond lines up a long shot (4 rifle ammo left).
+ [Sniper] long shot misses.
+ [DemolitionsExpert] Christopher throws a grenade! (rolled 1, killing 1 | 1 grenades left)
+ [DemolitionsExpert] 1 zombie(s) destroyed.
+ [ShieldBearer] Bron raised shield! (3 rounds / 5 dmg cap)
+ [Sniper] Kong lines up a long shot (4 rifle ammo left).
+ [Sniper] long shot hits for 3 dmg.
+ [DemolitionsExpert] Peter throws a grenade! (rolled 5, killing 5 | 1 grenades left)
+ [DemolitionsExpert] 5 zombie(s) destroyed.
+ [ShieldBearer] Billy raised shield! (3 rounds / 5 dmg cap)
+Julia vs Zombie (HP 4)
+ [ShieldBearer] shield absorbs 2 dmg (2/5 used).
+ [ShieldBearer] shield absorbs 2 dmg (4/5 used).
+ [ShieldBearer] Julia's shield drops (3 rounds elapsed). Cooldown 3 rounds.
+ Zombie defeated!
+ HP: 15/15 | Shells: 11 | Ammo:25 | Food:9 | Armor: 3 | Medkits:2 | Knife:yes | Shielded:false
+
+Diamond vs Zombie (HP 4)
+ Zombie defeated!
+ HP: 13/15 | Shells: 10 | Ammo:25 | Food:9 | Armor: 3 | Medkits:2 | Knife:yes | RifleAmmo:4
+
+Christopher vs Zombie (HP 4)
+ Zombie defeated!
+ HP: 15/15 | Shells: 11 | Ammo:25 | Food:9 | Armor: 3 | Medkits:2 | Knife:yes | Grenades:1
+
+Amy vs Zombie (HP 4)
+ Zombie defeated!
+ HP: 15/15 | Shells: 11 | Ammo:25 | Food:9 | Armor: 3 | Medkits:2 | Knife:yes
+
+Bron vs Zombie (HP 4)
+ [ShieldBearer] shield absorbs 2 dmg (2/5 used).
+ [ShieldBearer] shield absorbs 2 dmg (4/5 used).
+ [ShieldBearer] Bron's shield drops (3 rounds elapsed). Cooldown 3 rounds.
+ [ShieldBearer] Bron's shield is ready again.
+ Zombie defeated!
+ HP: 13/15 | Shells: 8 | Ammo:25 | Food:9 | Armor: 3 | Medkits:2 | Knife:yes | Shielded:false
+
+Kong vs Zombie (HP 4)
+ Zombie defeated!
+ HP: 15/15 | Shells: 11 | Ammo:25 | Food:9 | Armor: 3 | Medkits:2 | Knife:yes | RifleAmmo:4
+
+Leo vs Zombie (HP 4)
+ Zombie defeated!
+ HP: 11/15 | Shells: 9 | Ammo:25 | Food:9 | Armor: 3 | Medkits:2 | Knife:yes
+
+Peter vs Zombie (HP 4)
+ Zombie defeated!
+ HP: 11/15 | Shells: 9 | Ammo:25 | Food:9 | Armor: 3 | Medkits:2 | Knife:yes | Grenades:1
+
+Chue vs Zombie (HP 4)
+ Zombie defeated!
+ HP: 13/15 | Shells: 10 | Ammo:25 | Food:9 | Armor: 3 | Medkits:2 | Knife:yes
+
+Billy vs Zombie (HP 4)
+ [ShieldBearer] shield absorbs 2 dmg (2/5 used).
+ [ShieldBearer] shield absorbs 2 dmg (4/5 used).
+ [ShieldBearer] shield absorbs 1 dmg (5/5 used).
+ [ShieldBearer] Billy's shield drops (5 dmg cap reached). Cooldown 3 rounds.
+ Zombie defeated!
+ HP: 14/15 | Shells: 11 | Ammo:25 | Food:9 | Armor: 3 | Medkits:2 | Knife:yes | Shielded:false
+
+Status after Day 1:
+ Living people: 10
+ Living zombies: 3
+
+>>> DAY 2 <<<
+ Diamond eats for healing HP: 15
+ Bron eats for healing HP: 15
+ Leo eats for healing HP: 13
+ Peter eats for healing HP: 13
+ Chue eats for healing HP: 15
+ Billy eats for healing HP: 15
+ Leo uses a medkit! HP: 15
+ Peter uses a medkit! HP: 15
+ [Sniper] Diamond lines up a long shot (3 rifle ammo left).
+ [Sniper] long shot hits for 3 dmg.
+ [DemolitionsExpert] Christopher throws a grenade! (rolled 1, killing 1 | 0 grenades left)
+ [DemolitionsExpert] 1 zombie(s) destroyed.
+ [ShieldBearer] Bron raised shield! (3 rounds / 5 dmg cap)
+ [DemolitionsExpert] Peter throws a grenade! (rolled 5, killing 3 | 0 grenades left)
+ [DemolitionsExpert] 3 zombie(s) destroyed.
+Julia vs Zombie (HP 1)
+ [ShieldBearer] Julia's shield is ready again.
+ Zombie defeated!
+ HP: 11/15 | Shells: 6 | Ammo:25 | Food:8 | Armor: 3 | Medkits:2 | Knife:yes | Shielded:false
+
+Diamond vs Zombie (HP 4)
+ Zombie defeated!
+ HP: 11/15 | Shells: 6 | Ammo:25 | Food:8 | Armor: 3 | Medkits:2 | Knife:yes | RifleAmmo:3
+
+Christopher vs Zombie (HP 4)
+ Zombie defeated!
+ HP: 11/15 | Shells: 7 | Ammo:25 | Food:8 | Armor: 3 | Medkits:2 | Knife:yes | Grenades:0
+
+Status after Day 2:
+ Living people: 10
+ Living zombies: 0
+
+========================
+ FINAL RESULT 
+========================
+
+THE PEOPLE SURVIVED!
+Survivors remaining: 10
+ -Julia [Health: 11, Ammo: 25, Food: 8, Medkits: 2, Armor: 3, Knife: YES, ALIVE]
+ -Diamond [Health: 11, Ammo: 25, Food: 8, Medkits: 2, Armor: 3, Knife: YES, ALIVE]
+ -Christopher [Health: 11, Ammo: 25, Food: 8, Medkits: 2, Armor: 3, Knife: YES, ALIVE]
+ -Amy [Health: 15, Ammo: 25, Food: 8, Medkits: 2, Armor: 3, Knife: YES, ALIVE]
+ -Bron [Health: 15, Ammo: 25, Food: 8, Medkits: 2, Armor: 3, Knife: YES, ALIVE]
+ -Kong [Health: 15, Ammo: 25, Food: 8, Medkits: 2, Armor: 3, Knife: YES, ALIVE]
+ -Leo [Health: 15, Ammo: 25, Food: 8, Medkits: 1, Armor: 3, Knife: YES, ALIVE]
+ -Peter [Health: 15, Ammo: 25, Food: 8, Medkits: 1, Armor: 3, Knife: YES, ALIVE]
+ -Chue [Health: 15, Ammo: 25, Food: 8, Medkits: 2, Armor: 3, Knife: YES, ALIVE]
+ -Billy [Health: 15, Ammo: 25, Food: 8, Medkits: 2, Armor: 3, Knife: YES, ALIVE]
+
+========================
+ DETAILED PERSON REPORT
+========================
+
+--- Julia ---
+ Status: SURVIVED
+ Final HP: 11/15
+ Final Shells: 6
+ Final Ammo: 25
+ Final Food: 8
+ Final Armor: 3
+ Final Medkits: 2
+ Knife: YES
+ Shotgun shells fired: 6 (hit: 2 missed: 4)
+ Shots fired: 0 (hit: 0 missed: 0)
+ Knife swings: 0 (hit: 0 missed: 0, kills: 0)
+ Damage taken: 4 (while shooting:4,  while in melee: 0)
+ Food eaten: 2 (normal) + 0 (healing)
+ Shield currently: down | damage absorbed (current/last shield): 0 | cooldown remaining: 0
+ Outcome:  Made it out alive!
+
+--- Diamond ---
+ Status: SURVIVED
+ Final HP: 11/15
+ Final Shells: 6
+ Final Ammo: 25
+ Final Food: 8
+ Final Armor: 3
+ Final Medkits: 2
+ Knife: YES
+ Shotgun shells fired: 6 (hit: 2 missed: 4)
+ Shots fired: 0 (hit: 0 missed: 0)
+ Knife swings: 0 (hit: 0 missed: 0, kills: 0)
+ Damage taken: 6 (while shooting:6,  while in melee: 0)
+ Food eaten: 1 (normal) + 1 (healing)
+ Sniper rifle ammo left: 3
+ Outcome:  Made it out alive!
+
+--- Christopher ---
+ Status: SURVIVED
+ Final HP: 11/15
+ Final Shells: 7
+ Final Ammo: 25
+ Final Food: 8
+ Final Armor: 3
+ Final Medkits: 2
+ Knife: YES
+ Shotgun shells fired: 5 (hit: 2 missed: 3)
+ Shots fired: 0 (hit: 0 missed: 0)
+ Knife swings: 0 (hit: 0 missed: 0, kills: 0)
+ Damage taken: 4 (while shooting:4,  while in melee: 0)
+ Food eaten: 2 (normal) + 0 (healing)
+ Grenades left: 0
+ Outcome:  Made it out alive!
+
+--- Amy ---
+ Status: SURVIVED
+ Final HP: 15/15
+ Final Shells: 11
+ Final Ammo: 25
+ Final Food: 8
+ Final Armor: 3
+ Final Medkits: 2
+ Knife: YES
+ Shotgun shells fired: 1 (hit: 1 missed: 0)
+ Shots fired: 0 (hit: 0 missed: 0)
+ Knife swings: 0 (hit: 0 missed: 0, kills: 0)
+ Damage taken: 0 (while shooting:0,  while in melee: 0)
+ Food eaten: 2 (normal) + 0 (healing)
+ Outcome:  Made it out alive!
+
+--- Bron ---
+ Status: SURVIVED
+ Final HP: 15/15
+ Final Shells: 8
+ Final Ammo: 25
+ Final Food: 8
+ Final Armor: 3
+ Final Medkits: 2
+ Knife: YES
+ Shotgun shells fired: 4 (hit: 1 missed: 3)
+ Shots fired: 0 (hit: 0 missed: 0)
+ Knife swings: 0 (hit: 0 missed: 0, kills: 0)
+ Damage taken: 2 (while shooting:2,  while in melee: 0)
+ Food eaten: 1 (normal) + 1 (healing)
+ Shield currently: UP | damage absorbed (current/last shield): 0 | cooldown remaining: 0
+ Outcome:  Made it out alive!
+
+--- Kong ---
+ Status: SURVIVED
+ Final HP: 15/15
+ Final Shells: 11
+ Final Ammo: 25
+ Final Food: 8
+ Final Armor: 3
+ Final Medkits: 2
+ Knife: YES
+ Shotgun shells fired: 1 (hit: 1 missed: 0)
+ Shots fired: 0 (hit: 0 missed: 0)
+ Knife swings: 0 (hit: 0 missed: 0, kills: 0)
+ Damage taken: 0 (while shooting:0,  while in melee: 0)
+ Food eaten: 2 (normal) + 0 (healing)
+ Sniper rifle ammo left: 4
+ Outcome:  Made it out alive!
+
+--- Leo ---
+ Status: SURVIVED
+ Final HP: 15/15
+ Final Shells: 9
+ Final Ammo: 25
+ Final Food: 8
+ Final Armor: 3
+ Final Medkits: 1
+ Knife: YES
+ Shotgun shells fired: 3 (hit: 1 missed: 2)
+ Shots fired: 0 (hit: 0 missed: 0)
+ Knife swings: 0 (hit: 0 missed: 0, kills: 0)
+ Damage taken: 4 (while shooting:4,  while in melee: 0)
+ Food eaten: 1 (normal) + 1 (healing)
+ Outcome:  Made it out alive!
+
+--- Peter ---
+ Status: SURVIVED
+ Final HP: 15/15
+ Final Shells: 9
+ Final Ammo: 25
+ Final Food: 8
+ Final Armor: 3
+ Final Medkits: 1
+ Knife: YES
+ Shotgun shells fired: 3 (hit: 1 missed: 2)
+ Shots fired: 0 (hit: 0 missed: 0)
+ Knife swings: 0 (hit: 0 missed: 0, kills: 0)
+ Damage taken: 4 (while shooting:4,  while in melee: 0)
+ Food eaten: 1 (normal) + 1 (healing)
+ Grenades left: 0
+ Outcome:  Made it out alive!
+
+--- Chue ---
+ Status: SURVIVED
+ Final HP: 15/15
+ Final Shells: 10
+ Final Ammo: 25
+ Final Food: 8
+ Final Armor: 3
+ Final Medkits: 2
+ Knife: YES
+ Shotgun shells fired: 2 (hit: 1 missed: 1)
+ Shots fired: 0 (hit: 0 missed: 0)
+ Knife swings: 0 (hit: 0 missed: 0, kills: 0)
+ Damage taken: 2 (while shooting:2,  while in melee: 0)
+ Food eaten: 1 (normal) + 1 (healing)
+ Outcome:  Made it out alive!
+
+--- Billy ---
+ Status: SURVIVED
+ Final HP: 15/15
+ Final Shells: 11
+ Final Ammo: 25
+ Final Food: 8
+ Final Armor: 3
+ Final Medkits: 2
+ Knife: YES
+ Shotgun shells fired: 1 (hit: 1 missed: 0)
+ Shots fired: 0 (hit: 0 missed: 0)
+ Knife swings: 0 (hit: 0 missed: 0, kills: 0)
+ Damage taken: 1 (while shooting:1,  while in melee: 0)
+ Food eaten: 1 (normal) + 1 (healing)
+ Shield currently: down | damage absorbed (current/last shield): 0 | cooldown remaining: 1
+ Outcome:  Made it out alive!
+
+=====================
