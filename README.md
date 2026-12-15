@@ -133,12 +133,12 @@ The array type stays Person - there is no subclass-specific typing in the collec
 ---
 ### Sample Output
 
-[View Output](Ouput Terminal - Unit 9.txt)
+[View Output](Oup)
 
 ---
 ## Acknowledgments
 
-- **Specification:** *Intro to Zombie — Person and Zombie Classes* (D2L) and *Unit 6 Study Guide — Classes*
+- **Specification:** *Extending The People* (D2L) and *Unit 9 Study Guide — Classes*
 - **Course:** Class lecture notes
 - **Textbook:** *Java: How to Program — An Objects Neutral Approach*, 12th Edition, by Paul Deitel and Harvey Deitel. ISBN: 978-0-13-759849-6
 - **Language:** Java 17+
